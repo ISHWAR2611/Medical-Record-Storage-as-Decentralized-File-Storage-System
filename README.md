@@ -1,0 +1,2 @@
+# Medical-Record-Storage-as-Decentralized-File-Storage-System
+Our platform uses blockchain to give patients full control over their medical data. By combining Ethereum with IPFS, we ensure your health records are private, permanent, and decentralized. No more central servers; just secure, patient-owned data that you can safely share with doctors anytime, anywhere. Secure. Private. Controlled by you.
